@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Audit Logs | De ferg money')
+@section('title', 'Audit Logs | ${APP_NAME}')
 
 @section('content')
 
