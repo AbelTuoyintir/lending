@@ -1,6 +1,6 @@
 @extends('layouts.portal')
 
-@section('title', 'Help & Support — De ferg money Portal')
+@section('title', 'Help & Support — HOPE AND HELP FINANCIAL CYCLE Portal')
 
 @section('content')
 <div class="max-w-3xl mx-auto space-y-6" x-data="{ openFaq: null }">
