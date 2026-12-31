@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@yield('title', '${APP_NAME} — Customer Lending Portal')</title>
+    <title>@yield('title', 'HOPE-AND-HELP-FINANCIAL-CYCLE — Customer Lending Portal')</title>
 
     @vite([
         'resources/css/app.css',
