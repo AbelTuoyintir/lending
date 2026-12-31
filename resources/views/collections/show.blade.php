@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Collection View - ' . $loan->loan_number . ' | De ferg money')
+@section('title', 'Collection View - ' . $loan->loan_number . ' | HOPE AND HELP FINANCIAL CYCLE')
 @section('page-title', 'Collection Management View')
 
 @section('content')
