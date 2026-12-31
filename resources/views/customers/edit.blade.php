@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Edit Customer ' . $customer->customer_number . ' | De ferg money')
+@section('title', 'Edit Customer ' . $customer->customer_number . ' | HOPE AND HELP FINANCIAL CYCLE')
 @section('page-title', 'Edit Customer Profile')
 
 @section('content')
