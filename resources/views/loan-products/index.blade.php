@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Loan Products | De ferg money')
+@section('title', 'Loan Products | HOPE AND HELP FINANCIAL CYCLE')
 
 @section('content')
 <div class="space-y-6">
