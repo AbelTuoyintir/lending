@@ -2,7 +2,7 @@
 <html>
 <head>
     <meta charset="utf-8">
-    <title>Welcome to FinCore</title>
+    <title>Welcome to HOPE AND HELP FINANCIAL CYCLE</title>
     <style>
         body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f8fafc; color: #1e293b; margin: 0; padding: 24px; }
         .container { max-width: 600px; margin: 0 auto; background: #ffffff; border-radius: 12px; border: 1px solid #e2e8f0; padding: 32px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); }
@@ -24,7 +24,7 @@
 <body>
     <div class="container">
         <div class="header">
-            <div class="logo">FinCore Portal</div>
+            <div class="logo">HOPE AND HELP FINANCIAL CYCLE Portal</div>
             <div class="subtitle">Your Customer Account Access Details</div>
         </div>
 
