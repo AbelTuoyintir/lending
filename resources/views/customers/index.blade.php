@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Customers | De ferg money')
+@section('title', 'Customers | HOPE AND HELP FINANCIAL CYCLE')
 @section('page-title', 'Borrowers & Customers Directory')
 
 @section('content')
