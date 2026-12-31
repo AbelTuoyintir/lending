@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $loanProduct->name . ' - Product Details | De ferg money')
+@section('title', $loanProduct->name . ' - Product Details | HOPE AND HELP FINANCIAL CYCLE')
 
 @section('content')
 
