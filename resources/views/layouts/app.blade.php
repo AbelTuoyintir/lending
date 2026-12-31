@@ -75,7 +75,7 @@
 
         {{-- Footer --}}
         <footer class="border-t border-slate-200 bg-white py-4 px-6 text-xs text-slate-400 text-center flex flex-col sm:flex-row justify-between items-center gap-2">
-            <span>&copy; {{ date('Y') }} De ferg money Administrative Lending Management System. All rights reserved.</span>
+            <span>&copy; {{ date('Y') }} HOPE-AND-HELP-FINANCIAL-CYCLE Administrative Lending Management System. All rights reserved.</span>
             <span class="font-mono text-[10px]">Strictly Confidential & Confidential Internal Access Only</span>
         </footer>
 
