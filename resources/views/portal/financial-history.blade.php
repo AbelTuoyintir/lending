@@ -1,6 +1,6 @@
 @extends('layouts.portal')
 
-@section('title', 'Financial History — De ferg money Portal')
+@section('title', 'Financial History — HOPE AND HELP FINANCIAL CYCLE Portal')
 
 @section('content')
 <div class="space-y-6">
